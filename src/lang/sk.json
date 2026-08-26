@@ -1670,7 +1670,7 @@
     "openwaCustomMessageDesc": "Nechajte prázdne, ak chcete použiť predvolenú správu.",
     "wayToWriteOpenwaChatId": "Telefónne číslo s medzinárodnou predvoľbou, avšak bez znamienka plus na začiatku ({0}), ID kontaktu ({1}) alebo ID skupiny ({2}). Správu môžete odoslať na viacero ID konverzácií, pričom ich oddeľte čiarkami.",
     "Pinglet Topic URL": "URL adresa témy",
-    "pingletTopicUrlDescription": "URL adresa témy Pinglet, na ktorú sa majú odosielať upozornenia, napr. https://app.pinglet.co.uk/your-namespace/alerts. Ak téma ešte neexistuje, vytvorí sa pri prvom zverejnení.",
+    "pingletTopicUrlDescription": "URL adresa témy Pinglet, na ktorú sa majú odosielať upozornenia, napr. https://pinglet.dev/your-namespace/alerts. Ak téma ešte neexistuje, vytvorí sa pri prvom zverejnení.",
     "Hash Key": "Hash kľúč",
     "wayToGetBearSMSToken": "Svoje používateľské meno a hash kľúč pre rozhranie BearSMS API môžete získať z {0}.",
     "bearsmsPhoneNumberDescription": "Číslo príjemcu s predvoľbou krajiny, bez znaku + alebo 00 (napr. 9725XXXXXXXX).",

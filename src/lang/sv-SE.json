@@ -1528,7 +1528,7 @@
     "ClickUp Channel ID Description": "Du hittar den i chattkanalens URL, direkt efter /chat/r/, t.ex. .../chat/r/abc123-4567.",
     "ClickUp API Token Description": "Du kan skapa en personlig åtkomst-token i ClickUp genom att gå till Inställningar -> Integrationer & ClickApps -> ClickUp API -> API-token",
     "Pinglet Topic URL": "Ämnes-URL",
-    "pingletTopicUrlDescription": "Publicerings-URL:en för Pinglet-ämnet att skicka aviseringar till, t.ex. https://app.pinglet.co.uk/ditt-namespace/alerts. Ämnet skapas vid första publiceringen om det inte redan finns.",
+    "pingletTopicUrlDescription": "Publicerings-URL:en för Pinglet-ämnet att skicka aviseringar till, t.ex. https://pinglet.dev/ditt-namespace/alerts. Ämnet skapas vid första publiceringen om det inte redan finns.",
     "Show this Maintenance Message on which Status Pages": "Visa detta underhållsmeddelande på vilka statussidor",
     "Teltonika SMS Gateway": "Teltonika SMS-nätsluss",
     "wayToGetOpenwaApiUrl": "Din OpenWA-instans-URL.",

@@ -1722,7 +1722,7 @@
     "plivoAnswerUrlHelptext": "URL-адрес, возвращающий XML-файл Plivo для вызова. Текст оповещения добавляется в качестве параметра запроса ?message=, поэтому ваша конечная точка может возвращать, например, <Response><Speak>{message}</Speak></Response>.",
     "ntpThresholdsTitle": "Пороговые значения NTP",
     "ntpDispersionThresholdHelp": "Отметьте как \"не работает\", если разброс значений корневых параметров превышает это значение. Разброс значений указывает на точность часов сервера.",
-    "pingletTopicUrlDescription": "URL-адрес публикации темы Pinglet, на которую будут отправляться оповещения, например, https://app.pinglet.co.uk/your-namespace/alerts. Тема создается при первой публикации, если она еще не существует.",
+    "pingletTopicUrlDescription": "URL-адрес публикации темы Pinglet, на которую будут отправляться оповещения, например, https://pinglet.dev/your-namespace/alerts. Тема создается при первой публикации, если она еще не существует.",
     "Pinglet Topic URL": "URL темы",
     "ntpStratumThreshold": "Порог стратификации",
     "pingPacketSizeWarning": "Размер пакета меньше 16 не приводит к определению времени кругового пути в Linux",

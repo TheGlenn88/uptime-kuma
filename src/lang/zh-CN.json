@@ -1704,7 +1704,7 @@
     "ntpStratumThresholdHelp": "层级等于或高于此值时，标记为故障。层级表示时间源质量（1 代表来自GPS/原子钟，16 代表无法同步）。",
     "ntpOffsetThresholdHelp": "时间偏移量超过此毫秒值时，标记为故障。",
     "Pinglet Topic URL": "主题URL",
-    "pingletTopicUrlDescription": "用于发送告警的 Pinglet 主题发布 URL，例如 https://app.pinglet.co.uk/your-namespace/alerts。如果主题尚不存在，将在首次发布时自动创建。",
+    "pingletTopicUrlDescription": "用于发送告警的 Pinglet 主题发布 URL，例如 https://pinglet.dev/your-namespace/alerts。如果主题尚不存在，将在首次发布时自动创建。",
     "wayToGetOpenwaApiUrl": "您的 OpenWA 实例 URL。",
     "wayToGetOpenwaApiKey": "用于您的 OpenWA 实例的 API 密钥。",
     "openwaSession": "会话",

@@ -1667,7 +1667,7 @@
     "plivoAnswerUrl": "URL di risposta",
     "plivoAnswerUrlHelptext": "URL che restituisce il file XML di Plivo per la chiamata. Il testo dell'avviso viene aggiunto come parametro di query ?message=, quindi il tuo dispositivo può restituire, ad esempio, <Response><Speak>{message}</Speak></Response>.",
     "Pinglet Topic URL": "URL dell'argomento",
-    "pingletTopicUrlDescription": "L'URL di pubblicazione dell'argomento Pinglet a cui inviare gli avvisi, ad esempio https://app.pinglet.co.uk/your-namespace/alerts. L'argomento viene creato al primo aggiornamento se non esiste già.",
+    "pingletTopicUrlDescription": "L'URL di pubblicazione dell'argomento Pinglet a cui inviare gli avvisi, ad esempio https://pinglet.dev/your-namespace/alerts. L'argomento viene creato al primo aggiornamento se non esiste già.",
     "ClickUp API Token": "Token API di ClickUp",
     "ClickUp API Token Description": "È possibile creare un token di accesso personale in ClickUp andando su Impostazioni -> Integrazioni e ClickApps -> API di ClickUp -> Token API",
     "ClickUp Workspace ID": "ID dell'area di lavoro ClickUp",

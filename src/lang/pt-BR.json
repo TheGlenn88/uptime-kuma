@@ -1679,7 +1679,7 @@
     "turbosmtpConsumerKey": "Chave do Consumidor",
     "turbosmtpConsumerSecret": "Segredo do Consumidor",
     "Pinglet Topic URL": "URL do tópico",
-    "pingletTopicUrlDescription": "A URL de publicação do tópico do Pinglet para o qual os alertas serão enviados (por exemplo, https://app.pinglet.co.uk/your-namespace/alerts). O tópico é criado na primeira publicação, caso ainda não exista.",
+    "pingletTopicUrlDescription": "A URL de publicação do tópico do Pinglet para o qual os alertas serão enviados (por exemplo, https://pinglet.dev/your-namespace/alerts). O tópico é criado na primeira publicação, caso ainda não exista.",
     "Hash Key": "Chave de hash",
     "wayToGetBearSMSToken": "Você pode obter seu nome de usuário e chave hash da API do BearSMS em {0}.",
     "bearsmsPhoneNumberDescription": "Número do destinatário com código do país, sem + ou 00 (ex.: 9725XXXXXXXX).",
