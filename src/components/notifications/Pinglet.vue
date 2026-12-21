@@ -11,7 +11,7 @@
             class="form-control"
             required
             autocomplete="false"
-            placeholder="https://app.pinglet.co.uk/your-namespace/alerts"
+            placeholder="https://pinglet.dev/your-namespace/alerts"
         />
         <div class="form-text">
             {{ $t("pingletTopicUrlDescription") }}
